@@ -529,7 +529,7 @@ function Me(t) {
                 <tbody>
                   <xsl:for-each select="s:sitemapindex/s:sitemap">
                     <tr>
-                      <td class="url"><a href="{s:loc}"><xsl:value-of select="s:loc"/></a></td>
+                      <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="s:loc"/></a></td>
                       <td class="lastmod"><xsl:value-of select="s:lastmod"/></td>
                     </tr>
                   </xsl:for-each>
@@ -543,7 +543,7 @@ function Me(t) {
                 <tbody>
                   <xsl:for-each select="s:urlset/s:url">
                     <tr>
-                      <td class="url"><a href="{s:loc}"><xsl:value-of select="s:loc"/></a></td>
+                      <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="s:loc"/></a></td>
                       <td class="lastmod"><xsl:value-of select="s:lastmod"/></td>
                     </tr>
                   </xsl:for-each>
@@ -586,7 +586,7 @@ function Re(t) {
             <tbody>
               <xsl:for-each select="s:urlset/s:url">
                 <tr>
-                  <td class="url"><a href="{s:loc}"><xsl:value-of select="n:news/n:title"/></a></td>
+                  <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="n:news/n:title"/></a></td>
                   <td class="pubdate"><xsl:value-of select="n:news/n:publication_date"/></td>
                 </tr>
               </xsl:for-each>
@@ -1363,7 +1363,7 @@ async function F(t, s) {
 const Qe = {
   id: "agentcms-sitemaps",
   name: "Sitemaps",
-  version: "1.0.4",
+  version: "1.0.5",
   author: "AgentCMS",
   description: "Generates sitemap-index.xml, per-year sitemaps, an optional Google News sitemap, and a robots.txt that points to them.",
   readme: Ye,

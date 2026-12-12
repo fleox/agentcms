@@ -61,7 +61,7 @@ const EXTERNAL_DEPS = [
 //      the install-side artefacts (manifest.json + external.json).
 const PLUGINS = [
   { id: "core-seo", name: "Core SEO", version: "1.0.1" },
-  { id: "agentcms-sitemaps", name: "Sitemaps", version: "1.0.4" },
+  { id: "agentcms-sitemaps", name: "Sitemaps", version: "1.0.5" },
   { id: "agentcms-rss", name: "RSS", version: "1.1.1" },
   { id: "agentcms-archives", name: "Archives", version: "1.0.3" },
   { id: "agentcms-search", name: "Search", version: "1.0.3" },

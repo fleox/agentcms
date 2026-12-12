@@ -248,7 +248,7 @@ function buildSitemapXsl(language) {
                 <tbody>
                   <xsl:for-each select="s:sitemapindex/s:sitemap">
                     <tr>
-                      <td class="url"><a href="{s:loc}"><xsl:value-of select="s:loc"/></a></td>
+                      <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="s:loc"/></a></td>
                       <td class="lastmod"><xsl:value-of select="s:lastmod"/></td>
                     </tr>
                   </xsl:for-each>
@@ -262,7 +262,7 @@ function buildSitemapXsl(language) {
                 <tbody>
                   <xsl:for-each select="s:urlset/s:url">
                     <tr>
-                      <td class="url"><a href="{s:loc}"><xsl:value-of select="s:loc"/></a></td>
+                      <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="s:loc"/></a></td>
                       <td class="lastmod"><xsl:value-of select="s:lastmod"/></td>
                     </tr>
                   </xsl:for-each>
@@ -306,7 +306,7 @@ function buildNewsSitemapXsl(language) {
             <tbody>
               <xsl:for-each select="s:urlset/s:url">
                 <tr>
-                  <td class="url"><a href="{s:loc}"><xsl:value-of select="n:news/n:title"/></a></td>
+                  <td class="url"><a><xsl:attribute name="href"><xsl:value-of select="s:loc"/></xsl:attribute><xsl:value-of select="n:news/n:title"/></a></td>
                   <td class="pubdate"><xsl:value-of select="n:news/n:publication_date"/></td>
                 </tr>
               </xsl:for-each>

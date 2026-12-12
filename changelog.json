@@ -2,6 +2,15 @@
   "$comment": "Newest first. Read by agents (agentcms status) to tell users what changed and what to run. `breaking`: an older admin, skill or site setup stops working without action. `actions`: steps a hosted site needs after updating — deploy-admin, regenerate-all, sync-theme-assets. Keep every entry in English.",
   "versions": [
     {
+      "version": "0.4.5",
+      "date": "2026-12-12",
+      "breaking": false,
+      "changes": [
+        "Sitemaps (plugin 1.0.5): the sitemap stylesheets build their links with `xsl:attribute` instead of a literal `href=\"{s:loc}\"`. Crawlers that read the stylesheet as HTML (Google Search Console) reported a 404 on `/sitemaps/{s:loc}`. Existing sites get the new stylesheets with `plugins action agentcms-sitemaps stylesheets`."
+      ],
+      "actions": []
+    },
+    {
       "version": "0.4.4",
       "date": "2026-11-13",
       "breaking": false,

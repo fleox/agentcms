@@ -3395,7 +3395,7 @@ async function pluginAction(options, s, m, action, arg) {
   switch (m.id) {
     case "agentcms-sitemaps": {
       const baseUrl = requireBaseUrl(s, m.id);
-      const gen = await import("./chunks/generator-YZwAO81n.mjs");
+      const gen = await import("./chunks/generator-BWzU1U--.mjs");
       if (action === "regenerate") {
         await runTarget(s, m.id);
         return { action };
